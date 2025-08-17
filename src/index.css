@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme {
+    --color-nitika-500 : oklch(0.99 0.1 117);
+    --font-madhav: "Poppins", sans-serif;
+    --color-primary: #aab9ff;
+}
